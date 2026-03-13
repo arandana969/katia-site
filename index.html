@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Katia Solovskaia — Producer</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+background:#A3C4F3;
+color:#B22234;
+font-family:'Inter',sans-serif;
+-webkit-font-smoothing:antialiased;
+}
+
+.font-serif{
+font-family:'Playfair Display',serif;
+}
+
+.video-card{
+transition:transform 0.4s ease;
+}
+
+.video-card:hover{
+transform:translateY(-4px);
+}
+
+video{
+transition:all 0.8s cubic-bezier(0.25,1,0.5,1);
+filter:grayscale(100%);
+opacity:0.9;
+}
+
+.video-card:hover video{
+filter:none;
+opacity:1;
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="min-h-screen">
+
+<nav class="w-full px-8 md:px-16 py-10 flex flex-col md:flex-row justify-between items-center text-xs md:text-sm uppercase tracking-[0.2em]">
+
+<a href="#" class="font-bold tracking-[0.3em] mb-6 md:mb-0">
+K.S.
+</a>
+
+<div class="flex gap-8 md:gap-16 font-semibold">
+
+<a href="#" class="border-b-2 border-[#B22234] pb-1">Home</a>
+<a href="#">Work</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+
+</div>
+
+</nav>
+
+<main class="px-8 md:px-16 pt-16 pb-32">
+
+<h1 class="font-serif text-7xl md:text-[10rem] leading-[0.85] tracking-tighter">
+Katia<br>Solovskaia
+</h1>
+
+<div class="mt-12 flex flex-col md:flex-row justify-between items-start md:items-end gap-8">
+
+<p class="text-xl md:text-2xl uppercase tracking-[0.3em] font-bold">
+Producer
+</p>
+
+<p class="md:max-w-md text-lg leading-relaxed font-medium">
+Working in film and commercial production across Europe and North America.
+Creating visual narratives with a cinematic approach.
+</p>
+
+</div>
+
+<div class="mt-32 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+<!-- PROJECT -->
+
+<div class="video-card cursor-pointer">
+
+<div class="overflow-hidden aspect-video w-full">
+
+<video muted loop playsinline preload="metadata">
+
+<source src="video1.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<div class="mt-4">
+
+<h3 class="font-serif text-2xl">
+Project Title
+</h3>
+
+<p class="text-xs uppercase tracking-[0.2em] mt-2 font-bold">
+Commercial
+</p>
+
+</div>
+
+</div>
+
+
+<!-- PROJECT -->
+
+<div class="video-card cursor-pointer">
+
+<div class="overflow-hidden aspect-video w-full">
+
+<video muted loop playsinline preload="metadata">
+
+<source src="video2.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<div class="mt-4">
+
+<h3 class="font-serif text-2xl">
+Project Title
+</h3>
+
+<p class="text-xs uppercase tracking-[0.2em] mt-2 font-bold">
+Short Film
+</p>
+
+</div>
+
+</div>
+
+
+<!-- PROJECT -->
+
+<div class="video-card cursor-pointer">
+
+<div class="overflow-hidden aspect-video w-full">
+
+<video muted loop playsinline preload="metadata">
+
+<source src="video3.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<div class="mt-4">
+
+<h3 class="font-serif text-2xl">
+Project Title
+</h3>
+
+<p class="text-xs uppercase tracking-[0.2em] mt-2 font-bold">
+Music Video
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="mt-32 border-t border-[#B22234]/30 pt-16 flex flex-col md:flex-row justify-between items-center gap-6">
+
+<h2 class="font-serif text-5xl">
+Selected Archive
+</h2>
+
+<a href="#" class="uppercase tracking-[0.2em] text-sm flex items-center gap-3 font-bold">
+View All Work →
+</a>
+
+</div>
+
+</main>
+
+</div>
+
+
+<script>
+
+const videos = document.querySelectorAll("video");
+
+videos.forEach(video => {
+
+video.addEventListener("mouseenter", () => {
+video.play();
+});
+
+video.addEventListener("mouseleave", () => {
+video.pause();
+video.currentTime = 0;
+});
+
+});
+
+</script>
+
+</body>
+</html>
